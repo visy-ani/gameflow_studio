@@ -31,7 +31,7 @@ const Navbar = () => {
 
 
     setlastScrollY(currentScrollY);
-  }, [currentScrollY]);
+  }, [currentScrollY, lastScrollY]);
 
   useEffect(() => {
     if (navContainerRef.current) {

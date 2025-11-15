@@ -29,10 +29,10 @@ const HeroSection = () => {
   };
 
   useEffect(()=>{
-    if(loadedVideos === totalVideos - 1){
+    if(loadedVideos === totalVideos){
       setLoading(false);
     }
-  }, [loadedVideos])
+  }, [loadedVideos, totalVideos])
 
   useGSAP(
     () => {
