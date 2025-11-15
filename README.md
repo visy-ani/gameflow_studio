@@ -23,3 +23,35 @@ Gameflow Studio is a project built to practice and experiment with **GSAP (Green
 
 ---
 
+## 🤖 CodeRabbit Integration
+
+This project uses [CodeRabbit](https://www.coderabbit.ai/) for AI-powered code reviews. CodeRabbit provides:
+
+### Free Features
+- **Automated Code Reviews**: Context-aware analysis of pull requests
+- **Security Scanning**: Detection of vulnerabilities and security issues
+- **Performance Optimization**: Suggestions for improving code performance
+- **Best Practices**: TypeScript, React, and GSAP-specific recommendations
+
+### Pro Features (14-Day Trial Available)
+- **Agentic Chat**: Interactive Q&A in PR comments using `@coderabbitai`
+- **Enhanced Documentation Generation**: Auto-generated detailed docstrings with examples
+- **Enhanced Unit Test Generation**: Comprehensive test suites with edge case coverage
+- **Linters and SAST Tools**: Integration with 40+ linters and security scanning tools
+- **Product Analytics Dashboards**: Code review metrics and team performance insights
+- **Customizable Reports**: Tailored reports with export capabilities
+- **Code Graph Analysis**: Dependency mapping and impact analysis
+
+### Configuration
+
+CodeRabbit is configured via `.coderabbit.yaml` in the project root. The configuration includes:
+- Path filters for TypeScript/React files
+- Review settings and preferences
+- Documentation and test generation settings
+
+### Testing CodeRabbit
+
+See [CODERABBIT_TESTING.md](./CODERABBIT_TESTING.md) for comprehensive testing documentation and results.
+
+---
+

@@ -1,0 +1,61 @@
+# CodeRabbit Configuration
+# This file configures CodeRabbit AI code review for the Gameflow Studio project
+
+language: en
+
+reviews:
+  reviewers:
+    - name: codeRabbit
+      type: ai
+  
+  # Path filters - only review TypeScript and React files
+  path_filters:
+    - "src/**/*.{ts,tsx}"
+    - "*.{ts,tsx,js,jsx,json}"
+    - "*.config.{ts,js}"
+  
+  # Ignore patterns
+  ignore_files:
+    - "**/node_modules/**"
+    - "**/dist/**"
+    - "**/dist-ssr/**"
+    - "**/*.test.{ts,tsx}"
+    - "**/*.spec.{ts,tsx}"
+    - "**/public/**"
+    - "**/*.lock"
+    - "**/*.log"
+  
+  # Review settings
+  review_status: auto
+  high_level_summary: true
+  review_simple_changes: true
+  review_comment_lgtm: false
+  
+  # Enable detailed feedback
+  collapse_when_outdated: false
+  collapse_when_resolved: false
+
+# Code suggestions
+suggestions:
+  # Enable code suggestions
+  enabled: true
+  
+  # Language-specific settings
+  languages:
+    typescript:
+      enabled: true
+    javascript:
+      enabled: true
+    react:
+      enabled: true
+
+# Documentation generation
+documentation:
+  enabled: true
+  generate_docstrings: true
+
+# Test generation
+tests:
+  enabled: true
+  generate_tests: true
+
